@@ -121,7 +121,7 @@ The following table summarizes the proxy server configuration for Datacenter Pro
 
 - For **Self-Service Dedicated Datacenter Proxies**, the port indicates [the sequential number](https://developers.oxylabs.io/proxies/dedicated-datacenter-proxies/self-service/proxy-list?_gl=1*1xwrhcc*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) of an IP address from the acquired list.
 
-- For **Shared Datacenter Proxies**, you can also use country-specific entries. For instance, if you enter `dc.fr-pr.oxylabs.io:42000`, you'll have a French exit node. Once again, refer to our [documentation](https://developers.oxylabs.io/proxies/shared-datacenter-proxies/select-country?_gl=1*63hr09*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) for more information and the entire list of country-specific entries.
+- For **Datacenter Proxies**, you can also use country-specific entries. For instance, if you want to access IPs from specific locations, you have to provide a country – parameter with a two letter country code in your username. For example, if you want to use United States country parameter, add country-US. For more information and the entire list of country-specific entries refer to our documentation [documentation](https://developers.oxylabs.io/products/proxies/datacenter-proxies/select-country.) 
 
 ### Web Unblocker
 
