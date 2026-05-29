@@ -174,11 +174,11 @@ If you want to integrate **Web Unblocker**, you must _ignore the SSL certificate
 ### How to rotate proxies with node fetch
 Notably, while using proxies, most websites will ban the IP if you use the same proxy. The solution is to rotate the IPs.
 
-Oxylabs Residential and Shared Datacenter Proxies perform proxy rotation automatically and don't require external rotation.
+Oxylabs Residential Proxies perform proxy rotation automatically and don't require external rotation.
 
-Our Residential Proxies can either randomly change the proxy address for each request or use the same proxy IP for up to 30 minutes. Shared Datacenter Proxies also offer the above mentioned options but can keep the same IP indefinitely.
+Our Residential Proxies can either randomly change the proxy address for each request or use the same proxy IP for up to 24 hours. Datacenter Proxies also offer the above mentioned options but can keep the same IP indefinitely.
 
-See our documentation for [Residential](https://developers.oxylabs.io/proxies/residential-proxies?_gl=1*ax7hgv*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) and [Shared Datacenter Proxies](https://developers.oxylabs.io/proxies/shared-datacenter-proxies?_gl=1*ax7hgv*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) to find out more.
+See our documentation for [Residential](https://developers.oxylabs.io/proxies/residential-proxies?_gl=1*ax7hgv*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) and [Datacenter Proxies](https://developers.oxylabs.io/products/proxies/datacenter-proxies) to find out more.
 
 Dedicated Datacenter Proxies don't have an in-built rotation feature, but they can be implemented with our [Proxy Rotator](https://oxylabs.io/features/proxy-rotator). With this tool, you can easily automate the rotation of our Dedicated Datacenter Proxies.
 
