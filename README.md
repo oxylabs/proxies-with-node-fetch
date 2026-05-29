@@ -114,7 +114,7 @@ The following table summarizes the proxy server configuration for Datacenter Pro
 |---------------------------------------------|-----------------|-----------------------|--------|------------------------------------------|---------------------|
 | Enterprise Dedicated Datacenter Proxies     | `HTTP` or `SOCKS5` | A `selected IP` from the acquired list | `60000`  | Oxylabs proxy user’s username and password | Purchase via sales |
 | Self-Service Dedicated Datacenter Proxies   | `HTTP` or `HTTPS`  | `ddc.oxylabs.io`       | `8001`   | Oxylabs proxy user’s username and password | Purchase via the [dashboard](https://dashboard.oxylabs.io/en/?_gl=1*e17mbt*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) |
-| Shared Datacenter Proxies                   | `HTTP`             | `dc.pr.oxylabs.io`     | `10000`  | Oxylabs proxy user’s username and password | Purchase via the [dashboard](https://dashboard.oxylabs.io/en/?_gl=1*e17mbt*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) |
+| Datacenter Proxies                   | `HTTP`             | `dc.oxylabs.io`     | `8000`  | Oxylabs proxy user’s username and password | Purchase via the [dashboard](https://dashboard.oxylabs.io/en/?_gl=1*e17mbt*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) |
 
 
 - For **Enterprise Dedicated Datacenter Proxies**, you’ll have to choose an IP address from [the acquired list](https://developers.oxylabs.io/proxies/dedicated-datacenter-proxies/enterprise/proxy-lists?_gl=1*1xwrhcc*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.).
