@@ -105,7 +105,7 @@ Here, `USERNAME` and `PASSWORD` are your Oxylabs proxy user's credentials.
 
 Here, you can use country-specific entries. For example, if you use the proxy server as `au-pr.oxylabs.io:40000` instead of `pr.oxylabs.io:7777`, you'll get an IP in Australia. 
 
-Please see our [documentation](https://developers.oxylabs.io/proxies/residential-proxies/location-settings/country-specific-entry-nodes?_gl=1*t0gn4q*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) for a complete list of country-specific entry nodes and sticky session details.
+Please see our [documentation](https://developers.oxylabs.io/products/proxies/residential-proxies/location-settings/select-country) for a complete list of country-specific entry nodes and sticky session details.
 
 ### Datacenter Proxies
 The following table summarizes the proxy server configuration for Datacenter Proxies.
@@ -121,11 +121,11 @@ The following table summarizes the proxy server configuration for Datacenter Pro
 
 - For **Self-Service Dedicated Datacenter Proxies**, the port indicates [the sequential number](https://developers.oxylabs.io/proxies/dedicated-datacenter-proxies/self-service/proxy-list?_gl=1*1xwrhcc*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) of an IP address from the acquired list.
 
-- For **Datacenter Proxies**, you can also use country-specific entries. For instance, if you want to access IPs from specific locations, you have to provide a country – parameter with a two letter country code in your username. For example, if you want to use United States country parameter, add country-US. For more information and the entire list of country-specific entries refer to our documentation [documentation](https://developers.oxylabs.io/products/proxies/datacenter-proxies/select-country.) 
+- For **Datacenter Proxies**, you can also use country-specific entries. For instance, if you want to access IPs from specific locations, you have to provide a country – parameter with a two letter country code in your username. For example, if you want to use United States country parameter, add country-US. For more information and the entire list of country-specific entries refer to our documentation [documentation](https://developers.oxylabs.io/products/proxies/datacenter-proxies/select-country) 
 
 ### Web Unblocker
 
-When it comes to Web Unblocker, you have to use the `unblock.oxylabs.io:60000` endpoint and **ignore the SSL certificate**. It supports `HTTP` and `HTTPS` connection protocols. You can also connect to various [geo-locations](https://developers.oxylabs.io/advanced-proxy-solutions/web-unblocker/making-requests/geo-location?_gl=1*63hr09*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.), use [Custom Browser Instructions](https://developers.oxylabs.io/advanced-proxy-solutions/web-unblocker/headless-browser?_gl=1*1p7h7ss*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.), and utilize other functionalities by sending them as request headers. Visit the [documentation](https://developers.oxylabs.io/advanced-proxy-solutions/web-unblocker?_gl=1*1p7h7ss*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) to learn more.
+When it comes to Web Unblocker, you have to use the `unblock.oxylabs.io:60000` endpoint and **ignore the SSL certificate**. It supports `HTTP` and `HTTPS` connection protocols. You can also connect to various [geo-locations](https://developers.oxylabs.io/advanced-proxy-solutions/web-unblocker/making-requests/geo-location?_gl=1*63hr09*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.), use [Custom Browser Instructions](hhttps://developers.oxylabs.io/products/web-unblocker/custom-browser-instructions), and utilize other functionalities by sending them as request headers. Visit the [documentation](https://developers.oxylabs.io/advanced-proxy-solutions/web-unblocker?_gl=1*1p7h7ss*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) to learn more.
 
 ## Testing proxies
 
@@ -183,7 +183,7 @@ See our documentation for [Residential](https://developers.oxylabs.io/proxies/re
 Dedicated Datacenter Proxies don't have an in-built rotation feature, but they can be implemented with our [Proxy Rotator](https://oxylabs.io/features/proxy-rotator). With this tool, you can easily automate the rotation of our Dedicated Datacenter Proxies.
 
 ### Selecting a proxy randomly 
-Assuming you have a [proxy list](https://developers.oxylabs.io/proxies/dedicated-datacenter-proxies/proxy-lists?_gl=1*1aho529*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.), you can use the following code to rotate the proxies from the given proxy list. Within the example, we run the code three times, each time picking one of the proxies randomly.
+Assuming you have a [proxy list](https://developers.oxylabs.io/products/proxies/dedicated-datacenter-proxies/self-service/proxy-list), you can use the following code to rotate the proxies from the given proxy list. Within the example, we run the code three times, each time picking one of the proxies randomly.
 
 ```node
 const fetch = require("node-fetch");
