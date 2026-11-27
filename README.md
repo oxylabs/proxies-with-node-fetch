@@ -3,7 +3,7 @@
 [![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&utm_campaign=banner&groupid=877)
 
 <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
-<a href="https://developers.oxylabs.io"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
+<a href="https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
 <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
@@ -109,7 +109,7 @@ Here, `USERNAME` and `PASSWORD` are your Oxylabs proxy user's credentials.
 
 Here, you can use country-specific entries. For example, if you use the proxy server as `au-pr.oxylabs.io:40000` instead of `pr.oxylabs.io:7777`, you'll get an IP in Australia. 
 
-Please see our [documentation](https://developers.oxylabs.io/products/proxies/residential-proxies/location-settings/select-country) for a complete list of country-specific entry nodes and sticky session details.
+Please see our [documentation](https://developers.oxylabs.io/products/proxies/residential-proxies/location-settings/select-country?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877) for a complete list of country-specific entry nodes and sticky session details.
 
 ### Datacenter Proxies
 The following table summarizes the proxy server configuration for Datacenter Proxies.
@@ -121,15 +121,15 @@ The following table summarizes the proxy server configuration for Datacenter Pro
 | Datacenter Proxies                   | `HTTP`             | `dc.oxylabs.io`     | `8000`  | Oxylabs proxy user’s username and password | Purchase via the [dashboard](https://dashboard.oxylabs.io/en/?_gl=1*e17mbt*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) |
 
 
-- For **Enterprise Dedicated Datacenter Proxies**, you’ll have to choose an IP address from [the acquired list](https://developers.oxylabs.io/proxies/dedicated-datacenter-proxies/enterprise/proxy-lists?_gl=1*1xwrhcc*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.).
+- For **Enterprise Dedicated Datacenter Proxies**, you’ll have to choose an IP address from [the acquired list](https://developers.oxylabs.io/proxies/dedicated-datacenter-proxies/enterprise/proxy-lists?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877.).
 
-- For **Self-Service Dedicated Datacenter Proxies**, the port indicates [the sequential number](https://developers.oxylabs.io/proxies/dedicated-datacenter-proxies/self-service/proxy-list?_gl=1*1xwrhcc*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) of an IP address from the acquired list.
+- For **Self-Service Dedicated Datacenter Proxies**, the port indicates [the sequential number](https://developers.oxylabs.io/proxies/dedicated-datacenter-proxies/self-service/proxy-list?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877.) of an IP address from the acquired list.
 
-- For **Datacenter Proxies**, you can also use country-specific entries. For instance, if you want to access IPs from specific locations, you have to provide a country – parameter with a two letter country code in your username. For example, if you want to use United States country parameter, add country-US. For more information and the entire list of country-specific entries refer to our documentation [documentation](https://developers.oxylabs.io/products/proxies/datacenter-proxies/select-country) 
+- For **Datacenter Proxies**, you can also use country-specific entries. For instance, if you want to access IPs from specific locations, you have to provide a country – parameter with a two letter country code in your username. For example, if you want to use United States country parameter, add country-US. For more information and the entire list of country-specific entries refer to our documentation [documentation](https://developers.oxylabs.io/products/proxies/datacenter-proxies/select-country?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877) 
 
 ### Web Unblocker
 
-When it comes to Web Unblocker, you have to use the `unblock.oxylabs.io:60000` endpoint and **ignore the SSL certificate**. It supports `HTTP` and `HTTPS` connection protocols. You can also connect to various [geo-locations](https://developers.oxylabs.io/advanced-proxy-solutions/web-unblocker/making-requests/geo-location?_gl=1*63hr09*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.), use [Custom Browser Instructions](hhttps://developers.oxylabs.io/products/web-unblocker/custom-browser-instructions), and utilize other functionalities by sending them as request headers. Visit the [documentation](https://developers.oxylabs.io/advanced-proxy-solutions/web-unblocker?_gl=1*1p7h7ss*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) to learn more.
+When it comes to Web Unblocker, you have to use the `unblock.oxylabs.io:60000` endpoint and **ignore the SSL certificate**. It supports `HTTP` and `HTTPS` connection protocols. You can also connect to various [geo-locations](https://developers.oxylabs.io/advanced-proxy-solutions/web-unblocker/making-requests/geo-location?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877.), use [Custom Browser Instructions](hhttps://developers.oxylabs.io/products/web-unblocker/custom-browser-instructions?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877), and utilize other functionalities by sending them as request headers. Visit the [documentation](https://developers.oxylabs.io/advanced-proxy-solutions/web-unblocker?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877.) to learn more.
 
 ## Testing proxies
 
@@ -182,12 +182,12 @@ Oxylabs Residential Proxies perform proxy rotation automatically and don't requi
 
 Our Residential Proxies can either randomly change the proxy address for each request or use the same proxy IP for up to 24 hours. Datacenter Proxies also offer the above mentioned options but can keep the same IP indefinitely.
 
-See our documentation for [Residential](https://developers.oxylabs.io/proxies/residential-proxies?_gl=1*ax7hgv*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) and [Datacenter Proxies](https://developers.oxylabs.io/products/proxies/datacenter-proxies) to find out more.
+See our documentation for [Residential](https://developers.oxylabs.io/proxies/residential-proxies?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877.) and [Datacenter Proxies](https://developers.oxylabs.io/products/proxies/datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877) to find out more.
 
 Dedicated Datacenter Proxies don't have an in-built rotation feature, but they can be implemented with our [Proxy Rotator](https://oxylabs.io/features/proxy-rotator?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877). With this tool, you can easily automate the rotation of our Dedicated Datacenter Proxies.
 
 ### Selecting a proxy randomly 
-Assuming you have a [proxy list](https://developers.oxylabs.io/products/proxies/dedicated-datacenter-proxies/self-service/proxy-list), you can use the following code to rotate the proxies from the given proxy list. Within the example, we run the code three times, each time picking one of the proxies randomly.
+Assuming you have a [proxy list](https://developers.oxylabs.io/products/proxies/dedicated-datacenter-proxies/self-service/proxy-list?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877), you can use the following code to rotate the proxies from the given proxy list. Within the example, we run the code three times, each time picking one of the proxies randomly.
 
 ```node
 const fetch = require("node-fetch");
