@@ -117,8 +117,8 @@ The following table summarizes the proxy server configuration for Datacenter Pro
 | Proxies                                     | Proxy type      | Proxy address         | Port   | User credentials                         | Notes               |
 |---------------------------------------------|-----------------|-----------------------|--------|------------------------------------------|---------------------|
 | Enterprise Dedicated Datacenter Proxies     | `HTTP` or `SOCKS5` | A `selected IP` from the acquired list | `60000`  | Oxylabs proxy user’s username and password | Purchase via sales |
-| Self-Service Dedicated Datacenter Proxies   | `HTTP` or `HTTPS`  | `ddc.oxylabs.io`       | `8001`   | Oxylabs proxy user’s username and password | Purchase via the [dashboard](https://dashboard.oxylabs.io/en/?_gl=1*e17mbt*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) |
-| Datacenter Proxies                   | `HTTP`             | `dc.oxylabs.io`     | `8000`  | Oxylabs proxy user’s username and password | Purchase via the [dashboard](https://dashboard.oxylabs.io/en/?_gl=1*e17mbt*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) |
+| Self-Service Dedicated Datacenter Proxies   | `HTTP` or `HTTPS`  | `ddc.oxylabs.io`       | `8001`   | Oxylabs proxy user’s username and password | Purchase via the [dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877.) |
+| Datacenter Proxies                   | `HTTP`             | `dc.oxylabs.io`     | `8000`  | Oxylabs proxy user’s username and password | Purchase via the [dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877.) |
 
 
 - For **Enterprise Dedicated Datacenter Proxies**, you’ll have to choose an IP address from [the acquired list](https://developers.oxylabs.io/proxies/dedicated-datacenter-proxies/enterprise/proxy-lists?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877.).
