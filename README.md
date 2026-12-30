@@ -130,6 +130,14 @@ Here, you can use country-specific entries. For example, if you use the proxy se
 
 Please see our [documentation](https://developers.oxylabs.io/products/proxies/residential-proxies/location-settings/select-country?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877) for a complete list of country-specific entry nodes and sticky session details.
 
+To reach several markets from one proxy URL, keep the rotating endpoint and list up to 20 ISO 3166-1 alpha-2 country codes in the `cc` parameter of the username:
+
+```node
+const proxyUrl = `http://USERNAME-cc-DE,FR,GB,US,LT:PASSWORD@pr.oxylabs.io:7777`;
+```
+
+Exit nodes are spread across the listed countries in proportion to the pool available in each, and city, state, ZIP and ASN targeting do not apply alongside a country list. Multiple country selection covers Residential and Mobile Proxies; see the [location settings documentation](https://developers.oxylabs.io/products/proxies/residential-proxies/location-settings?utm_source=github&utm_medium=referral&utm_content=proxies-with-node-fetch&groupid=877).
+
 ### Datacenter Proxies
 The following table summarizes the proxy server configuration for Datacenter Proxies.
 
